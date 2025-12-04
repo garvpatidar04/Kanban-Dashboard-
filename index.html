@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Kanban Dashboard</title>
+</head>
+
+<body>
+    <main>
+        <header>
+            <nav>
+                <h1 class="nav-left">Kanban</h1>
+                <div class="nav-actions">
+                    <button class="nav-btn theme-toggle" aria-label="Toggle theme">
+                        🌙
+                    </button>
+                    <button class="nav-btn nav-right">Add Task</button>
+                </div>
+            </nav>
+        </header>
+        <section class="board">
+            <div class="task-columns" id="todo">
+                <div class="heading">
+                    <div class="right">Todo</div>
+                    <div class="left">count</div>
+                </div>
+            </div>
+            <div class="task-columns" id="progress">
+                <div class="heading">
+                    <div class="right">Progress</div>
+                    <div class="left">count</div>
+                </div>
+
+            </div>
+            <div class="task-columns" id="done">
+                <div class="heading">
+                    <div class="right">Done</div>
+                    <div class="left">count</div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <div class="modal add-new-task-modal">
+        <div class="bg"></div>
+        <div class="center">
+            <input type="text" placeholder="Task-title" id="task-title">
+            <textarea placeholder="Task-descripton" id="task-descripton"></textarea>
+            <button id="add-new-task" class="add-new-task-btn">Add Task</button>
+        </div>
+    </div>
+</body>
+<script src="app.js"></script>
+
+</html>
