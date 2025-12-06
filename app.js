@@ -91,10 +91,12 @@ adddTaskbtn.addEventListener('click', () => {
         modal.classList.remove('open');
         return;
     }
-    makeTasks(taskTitle, taskDescripton, todoColumn);
-    UpdateLocal();
-    countTasks();
-    modal.classList.remove('open');
+    requestAnimationFrame(()=>{ 
+        makeTasks(taskTitle, taskDescripton, todoColumn);
+        UpdateLocal();
+        countTasks();
+        modal.classList.remove('open');
+    })
 });
 
 function applyTheme(theme) {
